@@ -1,0 +1,8 @@
+app:
+  security:
+    dev-bypass-enabled: true
+
+logging:
+  level:
+    com.renjian.liuyingpu: DEBUG
+    org.springframework.security: INFO
